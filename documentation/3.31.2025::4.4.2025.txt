@@ -1,0 +1,15 @@
+START
+Objectives:
+    -Make a cube, make a distance resolution formula that makes the shapes appear solid.
+    -Begin researching/coding light functions.
+Investigation:
+    -Find out the best method of distributing light to objects.
+END
+Accomplishments
+    -I created a square, where I only succeeded in creating one side of the cube.
+    -I created a display factor for each type of object, so it appears more solid and
+    is custom tuned for each type of object. Worked relatively effectively and will
+    allow me to continue on to light with significant barriers.
+Barriers:
+    -I attempted to make a face that would then be rotated around the position of the
+    cube, but it did not work. Debugging for next week.

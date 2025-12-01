@@ -1,0 +1,14 @@
+START
+Objectives:
+    -Create rotational geometry functionality, as well as functionality for 3D
+    intersection
+Investigation:
+    -Learn proper use of three-axis rotation.
+END
+Accomplishments:
+    -Created prototype program for intersection with screen. Testing still required
+
+Barriers:
+    -I am not 100% sure my method works because it is a method I chose to use without the
+    ideas of google.
+    -Additionally, I caused some of my previous plans/code to become redundant.

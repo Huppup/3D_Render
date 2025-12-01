@@ -1,0 +1,25 @@
+START
+Objectives:
+    -Create a cube working with the SDL_render_geometry feature in order to have
+    cleaner solidity of shapes (as opposed to a group of points).
+Investigation:
+    -Look for making polyhedrons with multiple shapes/more customizable shapes than a
+    cube.
+END
+Accomplishments:
+    -I have made a mostly working RECTANGULAR_PRISM, for only light to be figured out, 
+    but has limited light capabilities at the moment.
+    -One can specify the dimensions of the rectangular prism, and it changes.
+    -Additionally, a lot of my structures and frameworks have finally been settled, and 
+    I hopefully won't have to change them again. 
+    -Lastly, I fixed the rendering bug that would send a point far right off the screen,
+    which would stretch out the triangle face across the screen. Now, it just stops 
+    rendering the face and looks cleaner.
+Barriers:
+    -I found out the hard way that the feature doesn't just render a square or a polygon
+    so I had to convert BACK to triangles, there were multiple seg faults, and a lot
+    of debugging. 
+    -My rectangular prism is sometimes going haywire on the lighting, the strangest thing
+    being that it only happens ever so often when I run my code. Not consistent, and not
+    always the same error. Sometimes it will go darker, and sometimes the color will be
+    way to bright. But also many times the color will be perfectly fine. 

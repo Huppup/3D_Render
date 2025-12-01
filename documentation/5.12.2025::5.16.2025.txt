@@ -1,0 +1,14 @@
+START
+Objectives:
+    -Proceed with the plan to make a more customizable polyhedron. This will be one of
+    the final steps. The more faces one has, the better the light dynamics will work.
+    -Also, attempt to connect it all with chunk loading (which has already been set up
+    for the most part)
+Investigation:
+    -Find a way to make a customizable polyhedron.
+END
+Accomplishments
+    -Created a spherical shape, has customizable dimensions + angles.
+    -Close to implementing chunking
+Barriers:
+    -ALMOST done, light and sound not fully finished, but I haven't done blocking yet and don't know how. That is a summer project.

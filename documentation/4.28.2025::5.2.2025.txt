@@ -1,0 +1,11 @@
+START
+Objectives:
+ -Convert rendering to triangle faces
+Investigation:
+ -Create new lattices for shapes, the old lattices wont work for triangle faces.
+END
+Accomplishments
+ -Began creation of triangle architectures, like 3 point storage. 
+ -Cube face lattice was begun.
+Barriers:
+ -A lot of my old code doesn't work for this method, so a lot of conversion is required.

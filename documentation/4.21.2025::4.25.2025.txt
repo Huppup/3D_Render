@@ -1,0 +1,15 @@
+START
+Objectives:
+    -Optimize Rendering via object priority (in front and behind objects)
+    -Optimize movement by only updating when necessary + frame capping.
+Investigation:
+    -Create method of blocking of view.
+    -Use previous game method to create time making and lookup multiple key use at a 
+    time with SDL.
+END
+Accomplishments
+    -Began chunking to advance methods of blocking and rendering efficiency
+    -Successfully implemented xyz movement with multiple keys, 
+Barriers:
+    -I don't know how to implement blocking with my method of rendering that would be
+    efficient

@@ -1,0 +1,17 @@
+START
+Objectives:
+    -Finish object intersection with screen and make sample colored dots to intersect
+    with the screen
+    -Create primitive moving features to test at different angles.
+    -Begin creation of lattices of shapes
+Investigation:
+    -Finish my attempt for intersection, and if it fails, consult google for some sort of
+    formula to help me.
+END
+Accomplishments
+    -I created my first shape lattice and it was rendered in 3D space. Moving was
+    possble. 
+    -Screen intersection method effective
+Barriers:
+    -Light has not yet been incorporated, so depth is not super clear. From what has 
+    been observed, the sphere looks effective

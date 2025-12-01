@@ -1,0 +1,54 @@
+
+void drawPoint(pos p, std::vector<light> vl) {
+    for (int j = 0; j < 3; j++) {
+        for (int i = 0; i < vl.size(); i++) {
+            float bright += vl[i].brightness(dist(vl[i].position.x,
+                        vl[i].position.y,
+                        vl[i].position.z,
+                        v[j].position.x,
+                        v[j].position.y,
+                        v[j].position.z));
+        }
+        v[j].color.r = min(1.0,v[j].color.r*bright);
+        v[j].color.g = min(1.0,v[j].color.g*bright);
+        v[j].color.b = min(1.0,v[j].color.b*bright);
+    }
+    pos temp;
+    temp.x = v.position.x; temp.y = v.position.y; temp.z = v.position.z;
+    spot inte = obs.intersect(temp);
+}
+
+void drawPoint(point p, std::vector<light> vl) {
+    float bright = 0;
+    for (int i = 0; i < vl.size(); i++) {
+        bright += vl[i].brightness(dist(vl[i].position.x,
+                                        vl[i].position.y,
+                                        vl[i].position.z,
+                                        p.x,p.y,p.z));
+    }
+    int red = static_cast<int>(bright*p.r);
+    int blue = static_cast<int>(bright*p.b);
+    int green = static_cast<int>(bright*p.g);
+    if (red + green + blue > 0) {
+        SDL_SetRenderDrawColor(renderer,
+                std::min(255,red),
+                std::min(255,green),
+                std::min(255,blue),
+                p.a);
+        pos temp;
+        temp.x = p.x; temp.y = p.y; temp.z = p.z;
+        spot inte = obs.intersect(temp);
+        int size_dist = static_cast<int>(2*(25-dist(p.x,p.y,p.z,
+                        obs.position.x,obs.position.y,obs.position.z)));
+        p.size = 4;//std::max(3,size_dist);
+        if (inte.x < 1280 && inte.x > 0 && inte.y < 800 && inte.y > 0) {
+            SDL_Rect point {
+                inte.x,
+                    inte.y,
+                    p.size,
+                    p.size
+            };
+            SDL_RenderFillRect(renderer,&point); 
+        }
+    }
+}

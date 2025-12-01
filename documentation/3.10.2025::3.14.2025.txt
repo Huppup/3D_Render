@@ -1,0 +1,20 @@
+START
+Objectives:
+    -Create Projection screen based on angles
+    -Create intersection formula for a line and the projection screen
+    -Test with example point that has a color of red, move point around
+Investigation:
+    -I don't know the math that allows one to calculate the location of a projection
+    screen based on angles
+    -I don't know how to find the intersection between a line and the projection screen
+    -I haven't yet coded a point with color
+
+END
+Accomplishments
+    -I was able to create a rotation formula, but I am unable to use it to create the
+    projection screen
+    -I was not able to get to the line/screen intersection without a projection screen
+    -Unable to test without a projection screen
+Barriers:
+    -I don't quite understand the geometry for this task. Code works fine, but my
+    understanding is lacking.
